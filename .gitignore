@@ -1,0 +1,5 @@
+*.wpress
+*.xml
+wp-content/uploads/
+wp-content/ai1wm-backups/
+wp-content/languages/ai1wm-backups/

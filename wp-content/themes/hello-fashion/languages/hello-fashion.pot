@@ -1,0 +1,255 @@
+# <!=Copyright (C) 2026 Blossom Themes
+# This file is distributed under the same license as the Hello Fashion package.=!>
+msgid ""
+msgstr ""
+"Project-Id-Version: Hello Fashion 1.0.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/hello-fashion\n"
+"POT-Creation-Date: 2026-04-03 08:21:27+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-Country: United States\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x:1,2c;_ex:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c;esc_"
+"attr__;esc_html__;esc_attr_e;esc_html_e;esc_attr_x:1,2c;esc_html_x:1,2c;\n"
+"X-Poedit-Basepath: ../\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-Bookmarks: \n"
+"X-Textdomain-Support: yes\n"
+"X-Generator: grunt-wp-i18n 1.0.4\n"
+
+#: functions.php:69
+msgid "Demo & Documentation"
+msgstr ""
+
+#: functions.php:82
+msgid "Demo Link: %1$sClick here.%2$s"
+msgstr ""
+
+#: functions.php:84
+msgid "Documentation Link: %1$sClick here.%2$s"
+msgstr ""
+
+#: functions.php:102
+msgid "Appearance Settings"
+msgstr ""
+
+#: functions.php:103
+msgid "Customize Typography, Header Image & Background Image"
+msgstr ""
+
+#: functions.php:121
+msgid "Primary Color"
+msgstr ""
+
+#: functions.php:122
+msgid "Primary color of the theme."
+msgstr ""
+
+#: functions.php:133
+msgid "Typography Settings"
+msgstr ""
+
+#: functions.php:153
+msgid "Primary Font"
+msgstr ""
+
+#: functions.php:154
+msgid "Primary font of the site."
+msgstr ""
+
+#: functions.php:175
+msgid "Secondary Font"
+msgstr ""
+
+#: functions.php:176
+msgid "Secondary font of the site."
+msgstr ""
+
+#: functions.php:198
+msgid "Font Size"
+msgstr ""
+
+#: functions.php:199
+msgid "Change the font size of your site."
+msgstr ""
+
+#: functions.php:223
+msgid "Load Google Fonts Locally"
+msgstr ""
+
+#: functions.php:224
+msgid ""
+"Enable to load google fonts from your own server instead from google's CDN. "
+"This solves privacy concerns with Google's CDN and their sometimes "
+"less-than-transparent policies."
+msgstr ""
+
+#: functions.php:243
+msgid "Preload Local Fonts"
+msgstr ""
+
+#: functions.php:244
+msgid "Preloading Google fonts will speed up your website speed."
+msgstr ""
+
+#: functions.php:252
+msgid "Click the button to reset the local fonts cache"
+msgstr ""
+
+#: functions.php:254
+msgid "Flush Local Font Files"
+msgstr ""
+
+#: functions.php:268
+msgid "Flush Local Fonts Cache"
+msgstr ""
+
+#: functions.php:287
+msgid "Layout Settings"
+msgstr ""
+
+#: functions.php:295 functions.php:315
+msgid "Header Layout"
+msgstr ""
+
+#: functions.php:316
+msgid "This is the layout for header."
+msgstr ""
+
+#: functions.php:329 functions.php:349
+msgid "Slider Layout"
+msgstr ""
+
+#: functions.php:350
+msgid "Choose the layout of the slider for your site."
+msgstr ""
+
+#: functions.php:363
+msgid "Home Page Layout"
+msgstr ""
+
+#: functions.php:383
+msgid "Homepage Layout"
+msgstr ""
+
+#: functions.php:384
+msgid "Choose the layout of the homepage for your site."
+msgstr ""
+
+#: functions.php:397
+msgid "General Sidebar Layout"
+msgstr ""
+
+#: functions.php:417
+msgid "Page Sidebar Layout"
+msgstr ""
+
+#: functions.php:418
+msgid ""
+"This is the general sidebar layout for pages. You can override the sidebar "
+"layout for individual page in respective page."
+msgstr ""
+
+#: functions.php:444
+msgid "Post Sidebar Layout"
+msgstr ""
+
+#: functions.php:445
+msgid ""
+"This is the general sidebar layout for posts & custom post. You can "
+"override the sidebar layout for individual post in respective post."
+msgstr ""
+
+#: functions.php:471
+msgid "Default Sidebar Layout"
+msgstr ""
+
+#: functions.php:472
+msgid "This is the general sidebar layout for whole site."
+msgstr ""
+
+#: functions.php:632
+msgid "Find Your Best Holiday"
+msgstr ""
+
+#: functions.php:633
+msgid "Find great adventure holidays and activities around the planet."
+msgstr ""
+
+#: functions.php:634
+msgid "Read More"
+msgstr ""
+
+#: functions.php:891
+msgid "Pages:"
+msgstr ""
+
+#: functions.php:1067
+msgid " Hello Fashion | Developed By "
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "Blossom Themes"
+msgstr ""
+
+#: functions.php:1069
+msgid " Powered by %s. "
+msgstr ""
+
+#: functions.php:1069
+msgid "https://wordpress.org/"
+msgstr ""
+
+#. Theme Name of the plugin/theme
+msgid "Hello Fashion"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "https://blossomthemes.com/wordpress-themes/hello-fashion/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Hello Fashion is an easy to use and mobile-friendly WordPress theme for "
+"professional bloggers. With Hello Fashion, you can create a website of "
+"different niches such as fashion, travel, lifestyle, beauty, recipes, "
+"makeup, journal, mom blog, coaching and much more. You can also choose from "
+"unlimited colors and 900+ Google Fonts to change your site look and feel "
+"with a single click. In addition, you can flaunt your Instagram posts and "
+"increase your followers. The newsletter integration will help you grow your "
+"email list and stay in touch with your readers. Hello Fashion is "
+"SEO-friendly, speed optimized, translation ready, RTL ready and WooCommerce "
+"compatible. Check demo at "
+"https://blossomthemes.com/theme-demo/?theme=hello-fashion, read the "
+"documentation at https://docs.blossomthemes.com/hello-fashion/, and get "
+"support at https://blossomthemes.com/support-ticket/."
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://blossomthemes.com/"
+msgstr ""
+
+#: functions.php:917
+#. Translators: If there are characters in your language that are not supported
+#. by respective fonts, translate this to 'off'. Do not translate into your own
+#. language.
+msgctxt "Primary Font: on or off"
+msgid "on"
+msgstr ""
+
+#: functions.php:918
+msgctxt "Secondary Font: on or off"
+msgid "on"
+msgstr ""
+
+#: functions.php:919
+msgctxt "Site Title Font: on or off"
+msgid "on"
+msgstr ""

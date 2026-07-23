@@ -1,0 +1,719 @@
+0000.001 (0) Opened log file at time: Thu, 16 Jul 2026 22:18:10 +0000 on http://localhost:8080/wordpress
+0000.004 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.5 WP: 7.0.1 PHP: 7.4.33 (apache2handler, Windows NT PHU 10.0 build 26200 (Windows 10) AMD64) MySQL: 10.4.27-MariaDB (max packet size=1048576) WPLANG: vi Server: Apache/2.4.54 (Win64) OpenSSL/1.1.1p PHP/7.4.33 safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 101.1M | 104M) multisite: N openssl: OpenSSL 1.1.1s  1 Nov 2022 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.006 (0) Free space on disk containing Updraft's temporary directory: 10183.7 MB
+0000.012 (0) Tasks: Backup files: 1 (schedule: weekly) Backup DB:  (schedule: weekly)
+0000.014 (0) Processed schedules. Combining jobs from identical schedules. Tasks now: Backup files: 1 Backup DB: 1
+0000.026 (0) Requesting semaphore lock (fd) (apparently via scheduler: last_scheduled_action_called_at=1783125478, seconds_ago=1114812)
+0000.032 (0) Set semaphore last lock (fd) time to 2026-07-16 22:18:10
+0000.034 (0) Semaphore lock (fd) complete
+0000.041 (0) Backup run: resumption=0, nonce=0f50a32f6956, file_nonce=0f50a32f6956 begun at=1784240290 (0s ago), job type=backup
+0000.045 (0) Scheduling a resumption (1) after 300 seconds (1784240590) in case this run gets aborted
+0000.058 (0) Checking if we have a zip executable available
+0000.062 (0) Creation of backups of directories: beginning
+0000.070 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0010.084 (0) Total entities for the zip file: 2038 directories, 11158 files (0 skipped as non-modified), 131.7 MB
+0010.103 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0010.256 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 100 files added (on-disk size: 378.7 KB)
+0010.339 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 200 files added (on-disk size: 378.7 KB)
+0010.406 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 300 files added (on-disk size: 378.7 KB)
+0010.489 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 400 files added (on-disk size: 378.7 KB)
+0010.565 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 500 files added (on-disk size: 378.7 KB)
+0010.645 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 600 files added (on-disk size: 378.7 KB)
+0010.738 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 700 files added (on-disk size: 378.7 KB)
+0010.807 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 800 files added (on-disk size: 378.7 KB)
+0010.893 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 900 files added (on-disk size: 378.7 KB)
+0010.971 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1000 files added (on-disk size: 378.7 KB)
+0010.976 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (22.3 MB, 11158 files batched, 1001 (1002) added so far); re-opening (prior size: 378.7 KB)
+0012.539 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1100 files added (on-disk size: 11987.4 KB)
+0012.675 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1200 files added (on-disk size: 11987.4 KB)
+0012.791 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1300 files added (on-disk size: 11987.4 KB)
+0012.878 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1400 files added (on-disk size: 11987.4 KB)
+0012.989 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1500 files added (on-disk size: 11987.4 KB)
+0013.109 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1600 files added (on-disk size: 11987.4 KB)
+0013.224 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1700 files added (on-disk size: 11987.4 KB)
+0013.316 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1800 files added (on-disk size: 11987.4 KB)
+0013.402 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25 MB, 11158 files batched, 897 (1899) added so far); re-opening (prior size: 11987.4 KB)
+0015.436 (0) A useful amount of data was added after this amount of zip processing: 3.4 s (normalised: 3.4 s, rate: 7435.5 KB/s)
+0015.440 (0) Performance is good - will increase the amount of data we attempt to batch (time=3.4480829238892, normalised_time=3.4429389516076, max_time=15.437412977219, data points known=1, old_max_bytes=26214400, new_max_bytes=70523908)
+0015.463 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 1900 files added (on-disk size: 19518.8 KB)
+0015.545 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2000 files added (on-disk size: 19518.8 KB)
+0015.645 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2100 files added (on-disk size: 19518.8 KB)
+0015.744 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2200 files added (on-disk size: 19518.8 KB)
+0015.842 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2300 files added (on-disk size: 19518.8 KB)
+0015.922 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2400 files added (on-disk size: 19518.8 KB)
+0016.018 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2500 files added (on-disk size: 19518.8 KB)
+0016.117 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2600 files added (on-disk size: 19518.8 KB)
+0016.212 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2700 files added (on-disk size: 19518.8 KB)
+0016.300 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2800 files added (on-disk size: 19518.8 KB)
+0016.389 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (8.3 MB, 11158 files batched, 1001 (2900) added so far); re-opening (prior size: 19518.8 KB)
+0017.811 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 2900 files added (on-disk size: 22617.7 KB)
+0017.949 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3000 files added (on-disk size: 22617.7 KB)
+0018.063 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3100 files added (on-disk size: 22617.7 KB)
+0018.219 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3200 files added (on-disk size: 22617.7 KB)
+0018.347 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3300 files added (on-disk size: 22617.7 KB)
+0018.469 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3400 files added (on-disk size: 22617.7 KB)
+0018.568 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3500 files added (on-disk size: 22617.7 KB)
+0018.691 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3600 files added (on-disk size: 22617.7 KB)
+0018.811 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3700 files added (on-disk size: 22617.7 KB)
+0018.972 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3800 files added (on-disk size: 22617.7 KB)
+0019.091 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 3900 files added (on-disk size: 22617.7 KB)
+0019.096 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (11.4 MB, 11158 files batched, 1001 (3901) added so far); re-opening (prior size: 22617.7 KB)
+0020.404 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4000 files added (on-disk size: 25744.5 KB)
+0020.492 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4100 files added (on-disk size: 25744.5 KB)
+0020.581 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4200 files added (on-disk size: 25744.5 KB)
+0020.664 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4300 files added (on-disk size: 25744.5 KB)
+0020.745 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4400 files added (on-disk size: 25744.5 KB)
+0020.821 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4500 files added (on-disk size: 25744.5 KB)
+0020.904 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4600 files added (on-disk size: 25744.5 KB)
+0021.025 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4700 files added (on-disk size: 25744.5 KB)
+0021.138 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4800 files added (on-disk size: 25744.5 KB)
+0021.256 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 4900 files added (on-disk size: 25744.5 KB)
+0021.260 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (11.6 MB, 11158 files batched, 1001 (4902) added so far); re-opening (prior size: 25744.5 KB)
+0023.421 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5000 files added (on-disk size: 33292.8 KB)
+0023.515 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5100 files added (on-disk size: 33292.8 KB)
+0023.670 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5200 files added (on-disk size: 33292.8 KB)
+0023.773 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5300 files added (on-disk size: 33292.8 KB)
+0024.056 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5400 files added (on-disk size: 33292.8 KB)
+0024.177 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5500 files added (on-disk size: 33292.8 KB)
+0024.270 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5600 files added (on-disk size: 33292.8 KB)
+0024.367 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5700 files added (on-disk size: 33292.8 KB)
+0024.476 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5800 files added (on-disk size: 33292.8 KB)
+0024.599 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 5900 files added (on-disk size: 33292.8 KB)
+0024.613 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (12.9 MB, 11158 files batched, 1001 (5903) added so far); re-opening (prior size: 33292.8 KB)
+0027.069 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6000 files added (on-disk size: 36473.4 KB)
+0027.151 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6100 files added (on-disk size: 36473.4 KB)
+0027.229 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6200 files added (on-disk size: 36473.4 KB)
+0027.302 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6300 files added (on-disk size: 36473.4 KB)
+0027.389 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6400 files added (on-disk size: 36473.4 KB)
+0027.483 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6500 files added (on-disk size: 36473.4 KB)
+0027.544 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6600 files added (on-disk size: 36473.4 KB)
+0027.620 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6700 files added (on-disk size: 36473.4 KB)
+0027.699 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6800 files added (on-disk size: 36473.4 KB)
+0027.774 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 6900 files added (on-disk size: 36473.4 KB)
+0027.782 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (4.7 MB, 11158 files batched, 1001 (6904) added so far); re-opening (prior size: 36473.4 KB)
+0030.247 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7000 files added (on-disk size: 37976.6 KB)
+0030.325 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7100 files added (on-disk size: 37976.6 KB)
+0030.390 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7200 files added (on-disk size: 37976.6 KB)
+0030.455 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7300 files added (on-disk size: 37976.6 KB)
+0030.546 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7400 files added (on-disk size: 37976.6 KB)
+0030.625 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7500 files added (on-disk size: 37976.6 KB)
+0030.704 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7600 files added (on-disk size: 37976.6 KB)
+0030.784 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7700 files added (on-disk size: 37976.6 KB)
+0030.865 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7800 files added (on-disk size: 37976.6 KB)
+0030.944 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 7900 files added (on-disk size: 37976.6 KB)
+0030.988 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (6.1 MB, 11158 files batched, 1001 (7905) added so far); re-opening (prior size: 37976.6 KB)
+0033.672 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8000 files added (on-disk size: 39852.5 KB)
+0033.773 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8100 files added (on-disk size: 39852.5 KB)
+0033.880 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8200 files added (on-disk size: 39852.5 KB)
+0033.970 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8300 files added (on-disk size: 39852.5 KB)
+0034.046 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8400 files added (on-disk size: 39852.5 KB)
+0034.137 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8500 files added (on-disk size: 39852.5 KB)
+0034.240 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8600 files added (on-disk size: 39852.5 KB)
+0034.338 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8700 files added (on-disk size: 39852.5 KB)
+0034.430 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8800 files added (on-disk size: 39852.5 KB)
+0034.546 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 8900 files added (on-disk size: 39852.5 KB)
+0034.555 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (5.6 MB, 11158 files batched, 1001 (8906) added so far); re-opening (prior size: 39852.5 KB)
+0037.316 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9000 files added (on-disk size: 41539.7 KB)
+0037.436 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9100 files added (on-disk size: 41539.7 KB)
+0037.523 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9200 files added (on-disk size: 41539.7 KB)
+0037.595 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9300 files added (on-disk size: 41539.7 KB)
+0037.711 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9400 files added (on-disk size: 41539.7 KB)
+0037.864 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9500 files added (on-disk size: 41539.7 KB)
+0038.047 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9600 files added (on-disk size: 41539.7 KB)
+0038.178 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9700 files added (on-disk size: 41539.7 KB)
+0038.331 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9800 files added (on-disk size: 41539.7 KB)
+0038.522 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 9900 files added (on-disk size: 41539.7 KB)
+0038.534 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (12.2 MB, 11158 files batched, 1001 (9907) added so far); re-opening (prior size: 41539.7 KB)
+0041.408 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10000 files added (on-disk size: 45487.5 KB)
+0041.541 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10100 files added (on-disk size: 45487.5 KB)
+0041.957 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10200 files added (on-disk size: 45487.5 KB)
+0042.246 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10300 files added (on-disk size: 45487.5 KB)
+0042.392 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10400 files added (on-disk size: 45487.5 KB)
+0042.551 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10500 files added (on-disk size: 45487.5 KB)
+0042.707 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10600 files added (on-disk size: 45487.5 KB)
+0042.891 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10700 files added (on-disk size: 45487.5 KB)
+0043.063 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10800 files added (on-disk size: 45487.5 KB)
+0043.218 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 10900 files added (on-disk size: 45487.5 KB)
+0043.240 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (5.4 MB, 11158 files batched, 1001 (10908) added so far); re-opening (prior size: 45487.5 KB)
+0045.821 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 11000 files added (on-disk size: 48282.8 KB)
+0045.945 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.tmp: 11100 files added (on-disk size: 48282.8 KB)
+0048.523 (0) Creating zip file manifest (backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.list-temp.tmp)
+0048.569 (0) Successfully created zip file manifest (size: 980449)
+0048.965 (0) Created plugins zip (0) - 52198.2 KB in 48.9 s (1067.7 KB/s) (sha1: bdc629ebd9acacdcd79fd40b6600f202b8e09dc5, sha256: 9a65bade864c4b50adf04bf0e767ea8eec4c90436bb973d982b9040adab51420)
+0048.980 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0048.982 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-ccdb1cb0930b9c0a36065b679ef74574)
+0051.177 (0) Google Drive: quota usage: used=6274.8 MB, total=15360 MB, available=9085.2 MB
+0051.185 (0) Google Drive: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip: Attempting to upload to Google Drive (into folder id: 1nalhAnOKoXYRliq0OtXwbb_8P4X92f2U)
+0054.647 (0) Googledrive chunked upload: 2 % uploaded (1048576)
+0056.491 (0) Googledrive chunked upload: 3.9 % uploaded (2097152 - increasing chunk size to 2048 KB - memory usage: 105.5 / 110)
+0059.330 (0) Googledrive chunked upload: 7.8 % uploaded (4194304)
+0061.302 (0) Googledrive chunked upload: 11.8 % uploaded (6291456 - increasing chunk size to 4096 KB - memory usage: 105.5 / 110)
+0066.113 (0) Googledrive chunked upload: 19.6 % uploaded (10485760)
+0071.021 (0) Googledrive chunked upload: 27.5 % uploaded (14680064)
+0074.185 (0) Googledrive chunked upload: 35.3 % uploaded (18874368)
+0078.863 (0) Googledrive chunked upload: 43.2 % uploaded (23068672)
+0082.041 (0) Googledrive chunked upload: 51 % uploaded (27262976)
+0084.616 (0) Googledrive chunked upload: 58.9 % uploaded (31457280)
+0089.161 (0) Googledrive chunked upload: 66.7 % uploaded (35651584)
+0093.110 (0) Googledrive chunked upload: 74.5 % uploaded (39845888)
+0097.716 (0) Googledrive chunked upload: 82.4 % uploaded (44040192)
+0102.322 (0) Googledrive chunked upload: 90.2 % uploaded (48234496)
+0105.921 (0) Googledrive chunked upload: 98.1 % uploaded (52428800)
+0109.671 (0) Googledrive chunked upload: 100 % uploaded (52428800)
+0109.677 (0) Google Drive: OK: Archive backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip uploaded in 58.49 seconds
+0109.679 (0) Recording as successfully uploaded: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip
+0109.689 (0) Deleting local file: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip: OK
+0109.701 (0) Beginning creation of dump of themes (split every: 400 MB)
+0111.051 (0) Total entities for the zip file: 590 directories, 2010 files (0 skipped as non-modified), 69.7 MB
+0111.156 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0111.253 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0111.349 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0111.446 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0111.537 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0111.642 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 600 files added (on-disk size: 0 KB)
+0111.758 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 700 files added (on-disk size: 0 KB)
+0111.857 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 800 files added (on-disk size: 0 KB)
+0111.946 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 900 files added (on-disk size: 0 KB)
+0111.988 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (30.8 MB, 949 (949) files added so far); re-opening (prior size: 0 KB)
+0114.067 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1000 files added (on-disk size: 9674.5 KB)
+0114.142 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1100 files added (on-disk size: 9674.5 KB)
+0114.217 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1200 files added (on-disk size: 9674.5 KB)
+0114.306 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1300 files added (on-disk size: 9674.5 KB)
+0114.389 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1400 files added (on-disk size: 9674.5 KB)
+0114.465 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1500 files added (on-disk size: 9674.5 KB)
+0114.550 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1600 files added (on-disk size: 9674.5 KB)
+0114.629 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1700 files added (on-disk size: 9674.5 KB)
+0114.704 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1800 files added (on-disk size: 9674.5 KB)
+0114.784 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 1900 files added (on-disk size: 9674.5 KB)
+0114.826 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (37.6 MB, 2010 files batched, 1001 (1950) added so far); re-opening (prior size: 9674.5 KB)
+0117.151 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.tmp: 2000 files added (on-disk size: 35646.6 KB)
+0117.401 (0) Creating zip file manifest (backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.list-temp.tmp)
+0117.411 (0) Successfully created zip file manifest (size: 145416)
+0117.700 (0) Created themes zip (0) - 36397.5 KB in 8 s (4554.4 KB/s) (sha1: 228bfacb1d1f3a8434fe437b809b7fbfb69aa4d7, sha256: 7b7060a492b965afb037d810f8116994bba9636319a15fa3bb6bcd82d9c8fbf3)
+0117.710 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0117.712 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-ccdb1cb0930b9c0a36065b679ef74574)
+0118.229 (0) Google Drive: quota usage: used=6325.8 MB, total=15360 MB, available=9034.2 MB
+0118.232 (0) Google Drive: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip: Attempting to upload to Google Drive (into folder id: 1nalhAnOKoXYRliq0OtXwbb_8P4X92f2U)
+0120.569 (0) Googledrive chunked upload: 2.8 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 104 / 108)
+0123.873 (0) Googledrive chunked upload: 8.4 % uploaded (3145728)
+0126.567 (0) Googledrive chunked upload: 14.1 % uploaded (5242880)
+0129.786 (0) Googledrive chunked upload: 19.7 % uploaded (7340032)
+0131.992 (0) Googledrive chunked upload: 25.3 % uploaded (9437184 - increasing chunk size to 4096 KB - memory usage: 104 / 108)
+0134.926 (0) Googledrive chunked upload: 36.6 % uploaded (13631488)
+0139.596 (0) Googledrive chunked upload: 47.8 % uploaded (17825792)
+0143.305 (0) Googledrive chunked upload: 59.1 % uploaded (22020096)
+0147.724 (0) Googledrive chunked upload: 70.3 % uploaded (26214400)
+0151.201 (0) Googledrive chunked upload: 81.6 % uploaded (30408704)
+0151.800 (0) Googledrive chunked upload: 92.8 % uploaded (34603008 - increasing chunk size to 8192 KB - memory usage: 104 / 108)
+0156.298 (0) Googledrive chunked upload: 100 % uploaded (34603008)
+0156.306 (0) Google Drive: OK: Archive backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip uploaded in 38.07 seconds
+0156.309 (0) Recording as successfully uploaded: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip
+0156.324 (0) Deleting local file: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip: OK
+0156.338 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots,wp-staging
+0156.341 (0) Looking for candidates to backup in: C:\xampp\htdocs\wordpress/wp-content/uploads
+0156.347 (0) finding files: 2026: adding to list (1)
+0156.349 (0) finding files: mwai_UNyieovq.log: adding to list (2)
+0156.352 (0) finding files: wc-logs: adding to list (3)
+0156.354 (0) finding files: woocommerce-placeholder-100x100.webp: adding to list (4)
+0156.357 (0) finding files: woocommerce-placeholder-1024x1024.webp: adding to list (5)
+0156.359 (0) finding files: woocommerce-placeholder-150x100.webp: adding to list (6)
+0156.362 (0) finding files: woocommerce-placeholder-150x150.webp: adding to list (7)
+0156.364 (0) finding files: woocommerce-placeholder-300x300.webp: adding to list (8)
+0156.367 (0) finding files: woocommerce-placeholder-765x500.webp: adding to list (9)
+0156.370 (0) finding files: woocommerce-placeholder-768x768.webp: adding to list (10)
+0156.372 (0) finding files: woocommerce-placeholder.webp: adding to list (11)
+0156.374 (0) finding files: woocommerce_uploads: adding to list (12)
+0156.377 (0) finding files: yellow-pencil: adding to list (13)
+0156.380 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0156.562 (0) Total entities for the zip file: 7 directories, 299 files (0 skipped as non-modified), 10.7 MB
+0156.700 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0156.797 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-uploads.zip.tmp: 200 files added (on-disk size: 0 KB)
+0157.245 (0) Creating zip file manifest (backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-uploads.zip.list-temp.tmp)
+0157.250 (0) Successfully created zip file manifest (size: 16717)
+0157.374 (0) Created uploads zip (0) - 11011.3 KB in 1 s (11178.2 KB/s) (sha1: d000cf0a922953dbf6689aa934d73d1bb9a91a09, sha256: f1c0e4e5ee7e0715dba25a01dfc85762b1b44f3aa4eb80ac68a01bdfeb46f48b)
+0157.390 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0157.395 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-ccdb1cb0930b9c0a36065b679ef74574)
+0157.918 (0) Google Drive: quota usage: used=6325.8 MB, total=15360 MB, available=9034.2 MB
+0157.923 (0) Google Drive: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-uploads.zip: Attempting to upload to Google Drive (into folder id: 1nalhAnOKoXYRliq0OtXwbb_8P4X92f2U)
+0160.242 (0) Googledrive chunked upload: 9.3 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 103.8 / 108)
+0162.879 (0) Googledrive chunked upload: 27.9 % uploaded (3145728)
+0166.170 (0) Googledrive chunked upload: 46.5 % uploaded (5242880)
+0167.710 (0) Googledrive chunked upload: 65.1 % uploaded (7340032 - increasing chunk size to 4096 KB - memory usage: 103.8 / 108)
+0172.743 (0) Googledrive chunked upload: 100 % uploaded (7340032)
+0172.751 (0) Google Drive: OK: Archive backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-uploads.zip uploaded in 14.82 seconds
+0172.754 (0) Recording as successfully uploaded: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-uploads.zip
+0172.761 (0) Deleting local file: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-uploads.zip: OK
+0172.772 (0) Beginning creation of dump of mu-plugins (split every: 400 MB)
+0172.775 (0) Does not exist: C:\xampp\htdocs\wordpress/wp-content/mu-plugins
+0172.777 (0) There are no mu-plugins to backup. Will not raise an error.
+0172.780 (0) mu-plugins: create_zip returned an error
+0172.785 (0) Beginning backup of other directories found in the content directory (index: 0)
+0172.787 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0172.790 (0) Looking for candidates to backup in: C:\xampp\htdocs\wordpress/wp-content
+0172.792 (0) finding files: ai1wm-backups: skipping: excluded by options (glob)
+0172.794 (0) finding files: index.php: adding to list (1)
+0172.797 (0) finding files: languages: adding to list (2)
+0172.799 (0) finding files: plugins: skipping: this is the plugins directory
+0172.801 (0) finding files: themes: skipping: this is the themes directory
+0172.804 (0) finding files: updraft: skipping: this is the updraft directory
+0172.806 (0) finding files: upgrade: skipping: excluded by options
+0172.808 (0) finding files: uploads: skipping: this is the uploads directory
+0173.066 (0) Total entities for the zip file: 5 directories, 451 files (0 skipped as non-modified), 12.5 MB
+0173.157 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip.tmp: 100 files added (on-disk size: 0 KB)
+0173.225 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip.tmp: 200 files added (on-disk size: 0 KB)
+0173.285 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip.tmp: 300 files added (on-disk size: 0 KB)
+0173.345 (0) Zip: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip.tmp: 400 files added (on-disk size: 0 KB)
+0174.402 (0) Creating zip file manifest (backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip.list-temp.tmp)
+0174.407 (0) Successfully created zip file manifest (size: 33378)
+0174.444 (0) Created others zip (0) - 3469 KB in 1.6 s (2132.5 KB/s) (sha1: 8c0c68c7fb65fca1256c74a5896ea9ea720a715f, sha256: cabea5a10efc4acee5e80f654dc6a46ca8cb99c6d7df0138c10a8bbe63c06d39)
+0174.452 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0174.455 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-ccdb1cb0930b9c0a36065b679ef74574)
+0174.976 (0) Google Drive: quota usage: used=6361.3 MB, total=15360 MB, available=8998.7 MB
+0174.979 (0) Google Drive: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip: Attempting to upload to Google Drive (into folder id: 1nalhAnOKoXYRliq0OtXwbb_8P4X92f2U)
+0178.432 (0) Googledrive chunked upload: 29.5 % uploaded (1048576)
+0181.076 (0) Googledrive chunked upload: 59 % uploaded (2097152)
+0182.889 (0) Googledrive chunked upload: 88.6 % uploaded (3145728 - increasing chunk size to 2048 KB - memory usage: 103.8 / 110)
+0185.595 (0) Googledrive chunked upload: 100 % uploaded (3145728)
+0185.602 (0) Google Drive: OK: Archive backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip uploaded in 10.62 seconds
+0185.604 (0) Recording as successfully uploaded: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip
+0185.608 (0) Deleting local file: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip: OK
+0185.622 (0) Saving backup status to database (elements: 8)
+0185.629 (0) Beginning creation of database dump (WordPress DB)
+0185.632 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,NO_ENGINE_SUBSTITUTION
+0185.685 (0) Table wp_options: Total expected rows (via COUNT): 809
+0185.755 (0) Table wp_options: Rows added in this batch (next record: 3975): 805 (uncompressed bytes in this segment=2594668) in 0.09 seconds
+0185.769 (0) Table wp_options: finishing file(s) (2, 381.6 KB)
+0185.782 (0) Table wp_users: Total expected rows (via COUNT): 1
+0185.784 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0185.790 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1205) in 0.01 seconds
+0185.801 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0185.818 (0) Table wp_usermeta: Total expected rows (via COUNT): 65
+0185.820 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0185.826 (0) Table wp_usermeta: Rows added in this batch (next record: 88): 65 (uncompressed bytes in this segment=6606) in 0.02 seconds
+0185.841 (0) Table wp_usermeta: finishing file(s) (2, 2.9 KB)
+0185.860 (0) Table wp_actionscheduler_actions: Total expected rows (via COUNT): 192
+0185.862 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0185.873 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 300): 192 (uncompressed bytes in this segment=81515) in 0.02 seconds
+0185.886 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 6.1 KB)
+0185.899 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+0185.904 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=625) in 0.01 seconds
+0185.915 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0185.927 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 8
+0185.929 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0185.933 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 8): 8 (uncompressed bytes in this segment=812) in 0.01 seconds
+0185.943 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.5 KB)
+0185.956 (0) Table wp_actionscheduler_logs: Total expected rows (via COUNT): 550
+0185.967 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 818): 550 (uncompressed bytes in this segment=55865) in 0.02 seconds
+0185.978 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 5.2 KB)
+0185.994 (0) Table wp_commentmeta: Total expected rows (via COUNT): 3
+0185.996 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.001 (0) Table wp_commentmeta: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=804) in 0.01 seconds
+0186.013 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0186.026 (0) Table wp_comments: Total expected rows (via COUNT): 4
+0186.028 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.031 (0) Table wp_comments: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=2985) in 0.01 seconds
+0186.042 (0) Table wp_comments: finishing file(s) (2, 1.1 KB)
+0186.059 (0) Table wp_links: Total expected rows (via COUNT): 0
+0186.064 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1027) in 0.01 seconds
+0186.074 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0186.094 (0) Table wp_postmeta: Total expected rows (via COUNT): 936
+0186.096 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.109 (0) Table wp_postmeta: Rows added in this batch (next record: 1443): 936 (uncompressed bytes in this segment=97677) in 0.03 seconds
+0186.121 (0) Table wp_postmeta: finishing file(s) (2, 12.2 KB)
+0186.144 (0) Table wp_posts: Total expected rows (via COUNT): 153
+0186.145 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.158 (0) Table wp_posts: Rows added in this batch (next record: 260): 153 (uncompressed bytes in this segment=319414) in 0.03 seconds
+0186.169 (0) Table wp_posts: finishing file(s) (2, 24.5 KB)
+0186.182 (0) Table wp_term_relationships: Total expected rows (approximate): 48
+0186.188 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 49 (uncompressed bytes in this segment=1392) in 0.01 seconds
+0186.198 (0) Table wp_term_relationships: finishing file(s) (2, 0.5 KB)
+0186.215 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 40
+0186.217 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.222 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 51): 40 (uncompressed bytes in this segment=2283) in 0.01 seconds
+0186.234 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.7 KB)
+0186.250 (0) Table wp_termmeta: Total expected rows (via COUNT): 23
+0186.251 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.256 (0) Table wp_termmeta: Rows added in this batch (next record: 23): 23 (uncompressed bytes in this segment=1530) in 0.01 seconds
+0186.267 (0) Table wp_termmeta: finishing file(s) (2, 0.6 KB)
+0186.279 (0) Table wp_terms: Total expected rows (via COUNT): 40
+0186.281 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.285 (0) Table wp_terms: Rows added in this batch (next record: 51): 40 (uncompressed bytes in this segment=2226) in 0.01 seconds
+0186.297 (0) Table wp_terms: finishing file(s) (2, 1 KB)
+0186.308 (0) Table wp_wc_category_lookup: Total expected rows (approximate): 5
+0186.313 (0) Table wp_wc_category_lookup: Rows added in this batch (next record: 1000): 5 (uncompressed bytes in this segment=633) in 0.01 seconds
+0186.322 (0) Table wp_wc_category_lookup: finishing file(s) (2, 0.4 KB)
+0186.336 (0) Table wp_wc_product_meta_lookup: Total expected rows (via COUNT): 25
+0186.337 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.343 (0) Table wp_wc_product_meta_lookup: Rows added in this batch (next record: 158): 25 (uncompressed bytes in this segment=4192) in 0.01 seconds
+0186.352 (0) Table wp_wc_product_meta_lookup: finishing file(s) (2, 0.8 KB)
+0186.364 (0) Table wp_wc_reserved_stock: Total expected rows (approximate): 0
+0186.369 (0) Table wp_wc_reserved_stock: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=716) in 0.01 seconds
+0186.380 (0) Table wp_wc_reserved_stock: finishing file(s) (2, 0.4 KB)
+0186.392 (0) Table wp_wc_tax_rate_classes: Total expected rows (via COUNT): 2
+0186.394 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.398 (0) Table wp_wc_tax_rate_classes: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=777) in 0.01 seconds
+0186.409 (0) Table wp_wc_tax_rate_classes: finishing file(s) (2, 0.5 KB)
+0186.424 (0) Table wp_woocommerce_order_itemmeta: Total expected rows (via COUNT): 92
+0186.426 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.431 (0) Table wp_woocommerce_order_itemmeta: Rows added in this batch (next record: 92): 92 (uncompressed bytes in this segment=4220) in 0.01 seconds
+0186.442 (0) Table wp_woocommerce_order_itemmeta: finishing file(s) (2, 1.2 KB)
+0186.458 (0) Table wp_woocommerce_payment_tokenmeta: Total expected rows (via COUNT): 0
+0186.462 (0) Table wp_woocommerce_payment_tokenmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=749) in 0.01 seconds
+0186.473 (0) Table wp_woocommerce_payment_tokenmeta: finishing file(s) (2, 0.4 KB)
+0186.489 (0) Table wp_mwai_filemeta: Total expected rows (via COUNT): 0
+0186.491 (0) Table wp_mwai_filemeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=544) in 0.01 seconds
+0186.502 (0) Table wp_mwai_filemeta: finishing file(s) (2, 0.3 KB)
+0186.516 (0) Table wp_mwai_files: Total expected rows (via COUNT): 0
+0186.520 (0) Table wp_mwai_files: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=823) in 0.01 seconds
+0186.529 (0) Table wp_mwai_files: finishing file(s) (2, 0.4 KB)
+0186.543 (0) Table wp_mwai_tasklogs: Total expected rows (via COUNT): 0
+0186.546 (0) Table wp_mwai_tasklogs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=787) in 0.01 seconds
+0186.556 (0) Table wp_mwai_tasklogs: finishing file(s) (2, 0.4 KB)
+0186.574 (0) Table wp_mwai_tasks: Total expected rows (via COUNT): 4
+0186.575 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.581 (0) Table wp_mwai_tasks: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=2160) in 0.01 seconds
+0186.592 (0) Table wp_mwai_tasks: finishing file(s) (2, 0.8 KB)
+0186.609 (0) Table wp_rag_documents: Total expected rows (via COUNT): 0
+0186.613 (0) Table wp_rag_documents: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=817) in 0.01 seconds
+0186.624 (0) Table wp_rag_documents: finishing file(s) (2, 0.5 KB)
+0186.640 (0) Table wp_wc_admin_note_actions: Total expected rows (via COUNT): 93
+0186.642 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.647 (0) Table wp_wc_admin_note_actions: Rows added in this batch (next record: 1944): 93 (uncompressed bytes in this segment=17633) in 0.01 seconds
+0186.659 (0) Table wp_wc_admin_note_actions: finishing file(s) (2, 3.3 KB)
+0186.674 (0) Table wp_wc_admin_notes: Total expected rows (via COUNT): 68
+0186.676 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.681 (0) Table wp_wc_admin_notes: Rows added in this batch (next record: 68): 68 (uncompressed bytes in this segment=33573) in 0.01 seconds
+0186.693 (0) Table wp_wc_admin_notes: finishing file(s) (2, 8.1 KB)
+0186.706 (0) Table wp_wc_customer_lookup: Total expected rows (via COUNT): 1
+0186.708 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.713 (0) Table wp_wc_customer_lookup: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1213) in 0.01 seconds
+0186.724 (0) Table wp_wc_customer_lookup: finishing file(s) (2, 0.6 KB)
+0186.739 (0) Table wp_wc_download_log: Total expected rows (via COUNT): 0
+0186.743 (0) Table wp_wc_download_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=716) in 0.01 seconds
+0186.754 (0) Table wp_wc_download_log: finishing file(s) (2, 0.4 KB)
+0186.770 (0) Table wp_wc_order_addresses: Total expected rows (via COUNT): 10
+0186.771 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.777 (0) Table wp_wc_order_addresses: Rows added in this batch (next record: 10): 10 (uncompressed bytes in this segment=2414) in 0.01 seconds
+0186.787 (0) Table wp_wc_order_addresses: finishing file(s) (2, 0.7 KB)
+0186.799 (0) Table wp_wc_order_coupon_lookup: Total expected rows (approximate): 0
+0186.804 (0) Table wp_wc_order_coupon_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=715) in 0.01 seconds
+0186.815 (0) Table wp_wc_order_coupon_lookup: finishing file(s) (2, 0.4 KB)
+0186.828 (0) Table wp_wc_order_operational_data: Total expected rows (via COUNT): 5
+0186.830 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.836 (0) Table wp_wc_order_operational_data: Rows added in this batch (next record: 14): 5 (uncompressed bytes in this segment=2377) in 0.01 seconds
+0186.846 (0) Table wp_wc_order_operational_data: finishing file(s) (2, 0.8 KB)
+0186.857 (0) Table wp_wc_order_product_lookup: Total expected rows (approximate): 3
+0186.863 (0) Table wp_wc_order_product_lookup: Rows added in this batch (next record: 1000): 5 (uncompressed bytes in this segment=1794) in 0.01 seconds
+0186.872 (0) Table wp_wc_order_product_lookup: finishing file(s) (2, 0.6 KB)
+0186.885 (0) Table wp_wc_order_stats: Total expected rows (via COUNT): 4
+0186.888 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.894 (0) Table wp_wc_order_stats: Rows added in this batch (next record: 224): 4 (uncompressed bytes in this segment=1804) in 0.01 seconds
+0186.903 (0) Table wp_wc_order_stats: finishing file(s) (2, 0.7 KB)
+0186.920 (0) Table wp_wc_order_tax_lookup: Total expected rows (approximate): 0
+0186.925 (0) Table wp_wc_order_tax_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=793) in 0.01 seconds
+0186.934 (0) Table wp_wc_order_tax_lookup: finishing file(s) (2, 0.4 KB)
+0186.947 (0) Table wp_wc_orders: Total expected rows (via COUNT): 5
+0186.949 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.955 (0) Table wp_wc_orders: Rows added in this batch (next record: 260): 5 (uncompressed bytes in this segment=3216) in 0.01 seconds
+0186.965 (0) Table wp_wc_orders: finishing file(s) (2, 1 KB)
+0186.977 (0) Table wp_wc_orders_meta: Total expected rows (via COUNT): 52
+0186.979 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0186.984 (0) Table wp_wc_orders_meta: Rows added in this batch (next record: 58): 52 (uncompressed bytes in this segment=5132) in 0.01 seconds
+0186.995 (0) Table wp_wc_orders_meta: finishing file(s) (2, 1.3 KB)
+0187.009 (0) Table wp_wc_product_attributes_lookup: Total expected rows (approximate): 0
+0187.014 (0) Table wp_wc_product_attributes_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=866) in 0.01 seconds
+0187.025 (0) Table wp_wc_product_attributes_lookup: finishing file(s) (2, 0.4 KB)
+0187.040 (0) Table wp_wc_product_download_directories: Total expected rows (via COUNT): 2
+0187.041 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.046 (0) Table wp_wc_product_download_directories: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=890) in 0.01 seconds
+0187.056 (0) Table wp_wc_product_download_directories: finishing file(s) (2, 0.5 KB)
+0187.069 (0) Table wp_wc_rate_limits: Total expected rows (via COUNT): 0
+0187.073 (0) Table wp_wc_rate_limits: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=667) in 0.01 seconds
+0187.083 (0) Table wp_wc_rate_limits: finishing file(s) (2, 0.4 KB)
+0187.098 (0) Table wp_wc_webhooks: Total expected rows (via COUNT): 0
+0187.100 (0) Table wp_wc_webhooks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1071) in 0.01 seconds
+0187.109 (0) Table wp_wc_webhooks: finishing file(s) (2, 0.5 KB)
+0187.125 (0) Table wp_woocommerce_api_keys: Total expected rows (via COUNT): 0
+0187.127 (0) Table wp_woocommerce_api_keys: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=873) in 0.01 seconds
+0187.139 (0) Table wp_woocommerce_api_keys: finishing file(s) (2, 0.4 KB)
+0187.152 (0) Table wp_woocommerce_attribute_taxonomies: Total expected rows (via COUNT): 0
+0187.155 (0) Table wp_woocommerce_attribute_taxonomies: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=835) in 0.01 seconds
+0187.164 (0) Table wp_woocommerce_attribute_taxonomies: finishing file(s) (2, 0.4 KB)
+0187.180 (0) Table wp_woocommerce_downloadable_product_permissions: Total expected rows (via COUNT): 0
+0187.182 (0) Table wp_woocommerce_downloadable_product_permissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1454) in 0.01 seconds
+0187.191 (0) Table wp_woocommerce_downloadable_product_permissions: finishing file(s) (2, 0.5 KB)
+0187.208 (0) Table wp_woocommerce_log: Total expected rows (via COUNT): 0
+0187.210 (0) Table wp_woocommerce_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=642) in 0.01 seconds
+0187.222 (0) Table wp_woocommerce_log: finishing file(s) (2, 0.4 KB)
+0187.234 (0) Table wp_woocommerce_order_items: Total expected rows (via COUNT): 11
+0187.236 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.241 (0) Table wp_woocommerce_order_items: Rows added in this batch (next record: 11): 11 (uncompressed bytes in this segment=1275) in 0.01 seconds
+0187.252 (0) Table wp_woocommerce_order_items: finishing file(s) (2, 0.6 KB)
+0187.266 (0) Table wp_woocommerce_payment_tokens: Total expected rows (via COUNT): 0
+0187.270 (0) Table wp_woocommerce_payment_tokens: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=744) in 0.01 seconds
+0187.280 (0) Table wp_woocommerce_payment_tokens: finishing file(s) (2, 0.4 KB)
+0187.295 (0) Table wp_woocommerce_sessions: Total expected rows (via COUNT): 1
+0187.297 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.301 (0) Table wp_woocommerce_sessions: Rows added in this batch (next record: 60): 1 (uncompressed bytes in this segment=1751) in 0.01 seconds
+0187.313 (0) Table wp_woocommerce_sessions: finishing file(s) (2, 0.8 KB)
+0187.325 (0) Table wp_woocommerce_shipping_zone_locations: Total expected rows (via COUNT): 1
+0187.327 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.330 (0) Table wp_woocommerce_shipping_zone_locations: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=907) in 0.01 seconds
+0187.339 (0) Table wp_woocommerce_shipping_zone_locations: finishing file(s) (2, 0.4 KB)
+0187.352 (0) Table wp_woocommerce_shipping_zone_methods: Total expected rows (via COUNT): 1
+0187.354 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.356 (0) Table wp_woocommerce_shipping_zone_methods: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=915) in 0.01 seconds
+0187.366 (0) Table wp_woocommerce_shipping_zone_methods: finishing file(s) (2, 0.4 KB)
+0187.379 (0) Table wp_woocommerce_shipping_zones: Total expected rows (via COUNT): 1
+0187.381 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.384 (0) Table wp_woocommerce_shipping_zones: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=741) in 0.01 seconds
+0187.393 (0) Table wp_woocommerce_shipping_zones: finishing file(s) (2, 0.4 KB)
+0187.409 (0) Table wp_woocommerce_tax_rate_locations: Total expected rows (via COUNT): 0
+0187.413 (0) Table wp_woocommerce_tax_rate_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=786) in 0.01 seconds
+0187.422 (0) Table wp_woocommerce_tax_rate_locations: finishing file(s) (2, 0.4 KB)
+0187.435 (0) Table wp_woocommerce_tax_rates: Total expected rows (via COUNT): 0
+0187.437 (0) Table wp_woocommerce_tax_rates: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1142) in 0.01 seconds
+0187.447 (0) Table wp_woocommerce_tax_rates: finishing file(s) (2, 0.4 KB)
+0187.466 (0) Table wp_wpbot_chat_report: Total expected rows (via COUNT): 0
+0187.469 (0) Table wp_wpbot_chat_report: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=671) in 0.01 seconds
+0187.480 (0) Table wp_wpbot_chat_report: finishing file(s) (2, 0.4 KB)
+0187.499 (0) Table wp_wpbot_conversation: Total expected rows (via COUNT): 1
+0187.500 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.505 (0) Table wp_wpbot_conversation: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=7217) in 0.01 seconds
+0187.517 (0) Table wp_wpbot_conversation: finishing file(s) (2, 1.2 KB)
+0187.532 (0) Table wp_wpbot_failed_response: Total expected rows (via COUNT): 0
+0187.536 (0) Table wp_wpbot_failed_response: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=558) in 0.01 seconds
+0187.545 (0) Table wp_wpbot_failed_response: finishing file(s) (2, 0.3 KB)
+0187.559 (0) Table wp_wpbot_response: Total expected rows (via COUNT): 1
+0187.560 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.565 (0) Table wp_wpbot_response: Rows added in this batch (next record: 2): 1 (uncompressed bytes in this segment=919) in 0.01 seconds
+0187.574 (0) Table wp_wpbot_response: finishing file(s) (2, 0.5 KB)
+0187.589 (0) Table wp_wpbot_sessions: Total expected rows (via COUNT): 1
+0187.590 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.593 (0) Table wp_wpbot_sessions: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=521) in 0.01 seconds
+0187.604 (0) Table wp_wpbot_sessions: finishing file(s) (2, 0.3 KB)
+0187.619 (0) Table wp_wpbot_user: Total expected rows (via COUNT): 1
+0187.621 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.624 (0) Table wp_wpbot_user: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=749) in 0.01 seconds
+0187.634 (0) Table wp_wpbot_user: finishing file(s) (2, 0.4 KB)
+0187.648 (0) Table wp_wpwbot_index: Total expected rows (approximate): 0
+0187.653 (0) Table wp_wpwbot_index: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=718) in 0.01 seconds
+0187.663 (0) Table wp_wpwbot_index: finishing file(s) (2, 0.4 KB)
+0187.675 (0) Table wp_yoast_expiring_store: Total expected rows (approximate): 0
+0187.679 (0) Table wp_yoast_expiring_store: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=533) in 0.01 seconds
+0187.689 (0) Table wp_yoast_expiring_store: finishing file(s) (2, 0.3 KB)
+0187.705 (0) Table wp_yoast_indexable: Total expected rows (via COUNT): 41
+0187.707 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.715 (0) Table wp_yoast_indexable: Rows added in this batch (next record: 66): 41 (uncompressed bytes in this segment=26916) in 0.02 seconds
+0187.727 (0) Table wp_yoast_indexable: finishing file(s) (2, 5.2 KB)
+0187.740 (0) Table wp_yoast_indexable_hierarchy: Total expected rows (approximate): 39
+0187.745 (0) Table wp_yoast_indexable_hierarchy: Rows added in this batch (next record: 1000): 39 (uncompressed bytes in this segment=1421) in 0.01 seconds
+0187.754 (0) Table wp_yoast_indexable_hierarchy: finishing file(s) (2, 0.5 KB)
+0187.769 (0) Table wp_yoast_migrations: Total expected rows (via COUNT): 26
+0187.772 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.782 (0) Table wp_yoast_migrations: Rows added in this batch (next record: 26): 26 (uncompressed bytes in this segment=1243) in 0.02 seconds
+0187.792 (0) Table wp_yoast_migrations: finishing file(s) (2, 0.6 KB)
+0187.805 (0) Table wp_yoast_primary_term: Total expected rows (via COUNT): 8
+0187.807 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.814 (0) Table wp_yoast_primary_term: Rows added in this batch (next record: 8): 8 (uncompressed bytes in this segment=1506) in 0.01 seconds
+0187.824 (0) Table wp_yoast_primary_term: finishing file(s) (2, 0.7 KB)
+0187.838 (0) Table wp_yoast_seo_links: Total expected rows (via COUNT): 41
+0187.839 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0187.845 (0) Table wp_yoast_seo_links: Rows added in this batch (next record: 81): 41 (uncompressed bytes in this segment=7389) in 0.01 seconds
+0187.855 (0) Table wp_yoast_seo_links: finishing file(s) (2, 1.5 KB)
+0187.860 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_options.table.tmpr3976.gz (1/68/fopen): adding to final database dump
+0187.870 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_options.table.gz (2/68/fopen): adding to final database dump
+0187.872 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_users.table.tmpr2.gz (3/68/fopen): adding to final database dump
+0187.874 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_users.table.gz (4/68/fopen): adding to final database dump
+0187.876 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_usermeta.table.tmpr89.gz (5/68/fopen): adding to final database dump
+0187.879 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_usermeta.table.gz (6/68/fopen): adding to final database dump
+0187.881 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_actionscheduler_actions.table.tmpr301.gz (7/68/fopen): adding to final database dump
+0187.884 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_actionscheduler_actions.table.gz (8/68/fopen): adding to final database dump
+0187.886 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_actionscheduler_claims.table.tmpr0.gz (9/68/fopen): adding to final database dump
+0187.889 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_actionscheduler_claims.table.gz (10/68/fopen): adding to final database dump
+0187.891 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_actionscheduler_groups.table.tmpr9.gz (11/68/fopen): adding to final database dump
+0187.894 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_actionscheduler_groups.table.gz (12/68/fopen): adding to final database dump
+0187.896 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_actionscheduler_logs.table.tmpr819.gz (13/68/fopen): adding to final database dump
+0187.898 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_actionscheduler_logs.table.gz (14/68/fopen): adding to final database dump
+0187.901 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_commentmeta.table.tmpr4.gz (15/68/fopen): adding to final database dump
+0187.903 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_commentmeta.table.gz (16/68/fopen): adding to final database dump
+0187.905 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_comments.table.tmpr5.gz (17/68/fopen): adding to final database dump
+0187.907 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_comments.table.gz (18/68/fopen): adding to final database dump
+0187.910 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_links.table.tmpr0.gz (19/68/fopen): adding to final database dump
+0187.912 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_links.table.gz (20/68/fopen): adding to final database dump
+0187.914 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_postmeta.table.tmpr1444.gz (21/68/fopen): adding to final database dump
+0187.917 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_postmeta.table.gz (22/68/fopen): adding to final database dump
+0187.919 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_posts.table.tmpr261.gz (23/68/fopen): adding to final database dump
+0187.922 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_posts.table.gz (24/68/fopen): adding to final database dump
+0187.924 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_term_relationships.table.tmpr100001.gz (25/68/fopen): adding to final database dump
+0187.927 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_term_relationships.table.gz (26/68/fopen): adding to final database dump
+0187.929 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_term_taxonomy.table.tmpr52.gz (27/68/fopen): adding to final database dump
+0187.931 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_term_taxonomy.table.gz (28/68/fopen): adding to final database dump
+0187.934 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_termmeta.table.tmpr24.gz (29/68/fopen): adding to final database dump
+0187.936 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_termmeta.table.gz (30/68/fopen): adding to final database dump
+0187.938 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_terms.table.tmpr52.gz (31/68/fopen): adding to final database dump
+0187.940 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_terms.table.gz (32/68/fopen): adding to final database dump
+0187.942 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_category_lookup.table.tmpr1001.gz (33/68/fopen): adding to final database dump
+0187.944 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_category_lookup.table.gz (34/68/fopen): adding to final database dump
+0187.947 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_product_meta_lookup.table.tmpr159.gz (35/68/fopen): adding to final database dump
+0187.949 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_product_meta_lookup.table.gz (36/68/fopen): adding to final database dump
+0187.951 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_reserved_stock.table.tmpr1.gz (37/68/fopen): adding to final database dump
+0187.953 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_reserved_stock.table.gz (38/68/fopen): adding to final database dump
+0187.955 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_tax_rate_classes.table.tmpr3.gz (39/68/fopen): adding to final database dump
+0187.957 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_tax_rate_classes.table.gz (40/68/fopen): adding to final database dump
+0187.959 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_order_itemmeta.table.tmpr93.gz (41/68/fopen): adding to final database dump
+0187.961 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_order_itemmeta.table.gz (42/68/fopen): adding to final database dump
+0187.963 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_payment_tokenmeta.table.tmpr0.gz (43/68/fopen): adding to final database dump
+0187.965 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_payment_tokenmeta.table.gz (44/68/fopen): adding to final database dump
+0187.967 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_mwai_filemeta.table.tmpr0.gz (45/68/fopen): adding to final database dump
+0187.969 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_mwai_filemeta.table.gz (46/68/fopen): adding to final database dump
+0187.971 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_mwai_files.table.tmpr0.gz (47/68/fopen): adding to final database dump
+0187.973 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_mwai_files.table.gz (48/68/fopen): adding to final database dump
+0187.975 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_mwai_tasklogs.table.tmpr0.gz (49/68/fopen): adding to final database dump
+0187.978 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_mwai_tasklogs.table.gz (50/68/fopen): adding to final database dump
+0187.981 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_mwai_tasks.table.tmpr5.gz (51/68/fopen): adding to final database dump
+0187.983 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_mwai_tasks.table.gz (52/68/fopen): adding to final database dump
+0187.986 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_rag_documents.table.tmpr0.gz (53/68/fopen): adding to final database dump
+0187.988 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_rag_documents.table.gz (54/68/fopen): adding to final database dump
+0187.990 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_admin_note_actions.table.tmpr1945.gz (55/68/fopen): adding to final database dump
+0187.993 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_admin_note_actions.table.gz (56/68/fopen): adding to final database dump
+0187.995 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_admin_notes.table.tmpr69.gz (57/68/fopen): adding to final database dump
+0187.997 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_admin_notes.table.gz (58/68/fopen): adding to final database dump
+0188.000 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_customer_lookup.table.tmpr2.gz (59/68/fopen): adding to final database dump
+0188.002 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_customer_lookup.table.gz (60/68/fopen): adding to final database dump
+0188.005 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_download_log.table.tmpr0.gz (61/68/fopen): adding to final database dump
+0188.007 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_download_log.table.gz (62/68/fopen): adding to final database dump
+0188.009 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_addresses.table.tmpr11.gz (63/68/fopen): adding to final database dump
+0188.011 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_addresses.table.gz (64/68/fopen): adding to final database dump
+0188.013 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_coupon_lookup.table.tmpr1.gz (65/68/fopen): adding to final database dump
+0188.016 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_coupon_lookup.table.gz (66/68/fopen): adding to final database dump
+0188.018 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_operational_data.table.tmpr15.gz (67/68/fopen): adding to final database dump
+0188.021 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_operational_data.table.gz (68/68/fopen): adding to final database dump
+0188.023 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_product_lookup.table.tmpr1001.gz (69/68/fopen): adding to final database dump
+0188.026 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_product_lookup.table.gz (70/68/fopen): adding to final database dump
+0188.028 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_stats.table.tmpr225.gz (71/68/fopen): adding to final database dump
+0188.030 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_stats.table.gz (72/68/fopen): adding to final database dump
+0188.032 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_tax_lookup.table.tmpr1.gz (73/68/fopen): adding to final database dump
+0188.034 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_order_tax_lookup.table.gz (74/68/fopen): adding to final database dump
+0188.037 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_orders.table.tmpr261.gz (75/68/fopen): adding to final database dump
+0188.039 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_orders.table.gz (76/68/fopen): adding to final database dump
+0188.041 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_orders_meta.table.tmpr59.gz (77/68/fopen): adding to final database dump
+0188.044 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_orders_meta.table.gz (78/68/fopen): adding to final database dump
+0188.046 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_product_attributes_lookup.table.tmpr1.gz (79/68/fopen): adding to final database dump
+0188.048 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_product_attributes_lookup.table.gz (80/68/fopen): adding to final database dump
+0188.050 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_product_download_directories.table.tmpr3.gz (81/68/fopen): adding to final database dump
+0188.052 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_product_download_directories.table.gz (82/68/fopen): adding to final database dump
+0188.054 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_rate_limits.table.tmpr0.gz (83/68/fopen): adding to final database dump
+0188.056 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_rate_limits.table.gz (84/68/fopen): adding to final database dump
+0188.058 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_webhooks.table.tmpr0.gz (85/68/fopen): adding to final database dump
+0188.061 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wc_webhooks.table.gz (86/68/fopen): adding to final database dump
+0188.063 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_api_keys.table.tmpr0.gz (87/68/fopen): adding to final database dump
+0188.065 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_api_keys.table.gz (88/68/fopen): adding to final database dump
+0188.067 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_attribute_taxonomies.table.tmpr0.gz (89/68/fopen): adding to final database dump
+0188.069 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_attribute_taxonomies.table.gz (90/68/fopen): adding to final database dump
+0188.071 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_downloadable_product_permissions.table.tmpr0.gz (91/68/fopen): adding to final database dump
+0188.074 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_downloadable_product_permissions.table.gz (92/68/fopen): adding to final database dump
+0188.076 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_log.table.tmpr0.gz (93/68/fopen): adding to final database dump
+0188.078 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_log.table.gz (94/68/fopen): adding to final database dump
+0188.080 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_order_items.table.tmpr12.gz (95/68/fopen): adding to final database dump
+0188.083 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_order_items.table.gz (96/68/fopen): adding to final database dump
+0188.085 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_payment_tokens.table.tmpr0.gz (97/68/fopen): adding to final database dump
+0188.087 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_payment_tokens.table.gz (98/68/fopen): adding to final database dump
+0188.089 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_sessions.table.tmpr61.gz (99/68/fopen): adding to final database dump
+0188.094 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_sessions.table.gz (100/68/fopen): adding to final database dump
+0188.096 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_shipping_zone_locations.table.tmpr2.gz (101/68/fopen): adding to final database dump
+0188.098 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_shipping_zone_locations.table.gz (102/68/fopen): adding to final database dump
+0188.100 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_shipping_zone_methods.table.tmpr2.gz (103/68/fopen): adding to final database dump
+0188.102 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_shipping_zone_methods.table.gz (104/68/fopen): adding to final database dump
+0188.104 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_shipping_zones.table.tmpr2.gz (105/68/fopen): adding to final database dump
+0188.107 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_shipping_zones.table.gz (106/68/fopen): adding to final database dump
+0188.108 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_tax_rate_locations.table.tmpr0.gz (107/68/fopen): adding to final database dump
+0188.110 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_tax_rate_locations.table.gz (108/68/fopen): adding to final database dump
+0188.112 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_tax_rates.table.tmpr0.gz (109/68/fopen): adding to final database dump
+0188.114 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_woocommerce_tax_rates.table.gz (110/68/fopen): adding to final database dump
+0188.117 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_chat_report.table.tmpr0.gz (111/68/fopen): adding to final database dump
+0188.119 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_chat_report.table.gz (112/68/fopen): adding to final database dump
+0188.122 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_conversation.table.tmpr2.gz (113/68/fopen): adding to final database dump
+0188.124 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_conversation.table.gz (114/68/fopen): adding to final database dump
+0188.126 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_failed_response.table.tmpr0.gz (115/68/fopen): adding to final database dump
+0188.128 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_failed_response.table.gz (116/68/fopen): adding to final database dump
+0188.130 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_response.table.tmpr3.gz (117/68/fopen): adding to final database dump
+0188.133 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_response.table.gz (118/68/fopen): adding to final database dump
+0188.135 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_sessions.table.tmpr2.gz (119/68/fopen): adding to final database dump
+0188.137 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_sessions.table.gz (120/68/fopen): adding to final database dump
+0188.139 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_user.table.tmpr2.gz (121/68/fopen): adding to final database dump
+0188.142 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpbot_user.table.gz (122/68/fopen): adding to final database dump
+0188.144 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpwbot_index.table.tmpr1.gz (123/68/fopen): adding to final database dump
+0188.146 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_wpwbot_index.table.gz (124/68/fopen): adding to final database dump
+0188.148 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_expiring_store.table.tmpr1.gz (125/68/fopen): adding to final database dump
+0188.150 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_expiring_store.table.gz (126/68/fopen): adding to final database dump
+0188.152 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_indexable.table.tmpr67.gz (127/68/fopen): adding to final database dump
+0188.155 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_indexable.table.gz (128/68/fopen): adding to final database dump
+0188.157 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_indexable_hierarchy.table.tmpr1001.gz (129/68/fopen): adding to final database dump
+0188.159 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_indexable_hierarchy.table.gz (130/68/fopen): adding to final database dump
+0188.161 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_migrations.table.tmpr27.gz (131/68/fopen): adding to final database dump
+0188.163 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_migrations.table.gz (132/68/fopen): adding to final database dump
+0188.165 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_primary_term.table.tmpr9.gz (133/68/fopen): adding to final database dump
+0188.167 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_primary_term.table.gz (134/68/fopen): adding to final database dump
+0188.169 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_seo_links.table.tmpr82.gz (135/68/fopen): adding to final database dump
+0188.171 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db-table-wp_yoast_seo_links.table.gz (136/68/fopen): adding to final database dump
+0188.189 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db.gz: finished writing out complete database file (482 KB)
+0188.221 (0) Total database tables backed up: 68 (backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db.gz, size: 493649, sha1: 7f4baf747d426e3b042e0e10eaaa26aeb0d5f3d3, sha256: 4321dfa408fc480ca73e5394ea4b6d75a8903ed101ee404065b7dd9fb19dbdd2)
+0188.232 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip: plugins: This file has already been successfully uploaded
+0188.233 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip: themes: This file has already been successfully uploaded
+0188.235 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-uploads.zip: uploads: This file has already been successfully uploaded
+0188.236 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip: others: This file has already been successfully uploaded
+0188.238 (0) backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db.gz: db: This file has not yet been successfully uploaded: will queue
+0188.239 (0) Saving backup history. Total backup size: 101.1 MB
+0188.244 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0188.249 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0188.252 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-ccdb1cb0930b9c0a36065b679ef74574)
+0188.723 (0) Google Drive: quota usage: used=6375.4 MB, total=15360 MB, available=8984.6 MB
+0188.725 (0) Google Drive: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db.gz: Attempting to upload to Google Drive (into folder id: 1nalhAnOKoXYRliq0OtXwbb_8P4X92f2U)
+0192.106 (0) Googledrive chunked upload: 100 % uploaded
+0192.112 (0) Google Drive: OK: Archive backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db.gz uploaded in 3.39 seconds
+0192.114 (0) Recording as successfully uploaded: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db.gz
+0192.118 (0) Deleting local file: backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-db.gz: OK
+0192.123 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0192.126 (0) Number of backup sets in history: 3; groups (db): 1
+0192.128 (0) Examining (for databases) backup set with group_id=0, nonce=0f50a32f6956, datestamp=1784240290 (Jul 16 2026 22:18:10)
+0192.130 (0) This backup set is the backup set just made, so will not be deleted.
+0192.130 (0) Examining (for databases) backup set with group_id=0, nonce=1e8d4ba8e910, datestamp=1783125478 (Jul 04 2026 00:37:58)
+0192.130 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0192.132 (0) Examining (for databases) backup set with group_id=0, nonce=4db6d215dfdf, datestamp=1782520635 (Jun 27 2026 00:37:15)
+0192.132 (0) 1782520635: db: this set includes a database (backup_2026-06-27-0037_VLU_STORE_4db6d215dfdf-db.gz); db count is now 2
+0192.132 (0) 1782520635: db: over retain limit (2); will delete this database
+0195.012 (0) Google Drive: backup_2026-06-27-0037_VLU_STORE_4db6d215dfdf-db.gz: Deletion successful
+0195.019 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0195.021 (0) Number of backup sets in history: 3; groups (files): 1
+0195.023 (0) Examining (for files) backup set with nonce=0f50a32f6956, datestamp=1784240290 (Jul 16 2026 22:18:10)
+0195.024 (0) This backup set is the backup set just made, so will not be deleted.
+0195.026 (0) This backup set is the backup set just made, so will not be deleted.
+0195.026 (0) This backup set is the backup set just made, so will not be deleted.
+0195.026 (0) This backup set is the backup set just made, so will not be deleted.
+0195.026 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0195.028 (0) Examining (for files) backup set with nonce=1e8d4ba8e910, datestamp=1783125478 (Jul 04 2026 00:37:58)
+0195.028 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0195.028 (0) Examining (for files) backup set with nonce=4db6d215dfdf, datestamp=1782520635 (Jun 27 2026 00:37:15)
+0195.028 (0) plugins: over retain limit (2); will delete this file entity
+0195.028 (0) themes: over retain limit (2); will delete this file entity
+0195.028 (0) uploads: over retain limit (2); will delete this file entity
+0195.028 (0) others: over retain limit (2); will delete this file entity
+0197.244 (0) Google Drive: backup_2026-06-27-0037_VLU_STORE_4db6d215dfdf-others.zip: Deletion successful
+0198.042 (0) Google Drive: backup_2026-06-27-0037_VLU_STORE_4db6d215dfdf-uploads.zip: Deletion successful
+0199.175 (0) Google Drive: backup_2026-06-27-0037_VLU_STORE_4db6d215dfdf-themes.zip: Deletion successful
+0200.415 (0) Google Drive: backup_2026-06-27-0037_VLU_STORE_4db6d215dfdf-plugins.zip: Deletion successful
+0200.424 (0) This backup set is now empty; will remove from history
+0200.428 (0) Deleting log file (log.4db6d215dfdf.txt)
+0200.431 (0) Retain: saving new backup history (sets now: 2) and finishing retain operation
+0200.440 (0) Resume backup (0f50a32f6956, 0): finish run
+0200.447 (0) Decremented the semaphore (fd) by 1
+0200.452 (0) Semaphore (fd) unlocked
+0200.458 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0200.467 (0) The backup succeeded and is now complete
+0200.471 (0) Deleting zip manifest (backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-plugins.zip.list.tmp)
+0200.475 (0) Deleting zip manifest (backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-themes.zip.list.tmp)
+0200.480 (0) Deleting zip manifest (backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-uploads.zip.list.tmp)
+0200.485 (0) Deleting zip manifest (backup_2026-07-16-2218_VLU_SPORT_0f50a32f6956-others.zip.list.tmp)
+0200.489 (0) No email will/can be sent - the user has not configured an email address.
+0200.492 (0) Sao lưu thành công và hiện đã hoàn tất

@@ -1,0 +1,164 @@
+# Translation of Themes - Fashion Lifestyle in Vietnamese
+# This file is distributed under the same license as the Themes - Fashion Lifestyle package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-04-06 13:21:03+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: vi_VN\n"
+"Project-Id-Version: Themes - Fashion Lifestyle\n"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Fashion Lifestyle"
+msgstr "Fashion Lifestyle"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Fashion Lifestyle is a child theme of Blossom Fashion WordPress blog theme to create stunning, lively and eye catching website. Whether you want to share your expert fashion tips, your favorite recipes or create a lifestyle, travel, food, beauty, make-up, coaching, wedding, portfolio, personal, girly, parenting or cooking blog, Fashion Lifestyle is an ideal choice for you. You can easily customize your website using the typography and color features. You can change the color to pink, purple, or any color you like. Fashion Lifestyle is mobile friendly and fully responsive to ensure your website looks great in different sized devices. Beautifully placed Instagram section can be used to show your Instagram account and increase your followers. The advertisement widget in the theme will help you easily monetize your blog. The well placed Newsletter section will help you to grow your email list and keep in touch with your visitors. Fashion Lifestyle is SEO friendly and speed optimized. The theme is translation ready and supports RTL and WooCommerce plugin for your utmost benefit. In addition, Fashion Lifestyle is backed by world class, one-on-one support, and a super active team of developers and designers ready to help! Check demo: https://blossomthemes.com/theme-demo/?theme=fashion-lifestyle, read documentation: https://docs.blossomthemes.com/docs/fashion-lifestyle/, and get support: https://blossomthemes.com/support-ticket/"
+msgstr ""
+"Fashion Lifestyle là child theme của theme Blossom Fashion, giúp bạn tạo website ấn tượng, sống động và thu hút ánh nhìn. Dù bạn muốn chia sẻ bí quyết thời trang, công thức nấu ăn, hay tạo blog về phong cách sống, du lịch, ẩm thực, làm đẹp, trang điểm, coaching, đám cưới, portfolio, cá nhân, girly, nuôi con hay nấu ăn, Fashion Lifestyle đều là lựa chọn lý tưởng. Bạn có thể dễ dàng tùy chỉnh website qua tính năng typography và màu sắc — thay đổi thành hồng, tím hay bất kỳ màu nào bạn thích. Theme mobile-friendly và hoàn toàn responsive trên mọi kích thước thiết bị. Phần Instagram được bố trí đẹp mắt giúp hiển thị tài khoản Instagram và tăng người theo dõi. Widget quảng cáo giúp kiếm tiền từ blog dễ dàng. Phần Newsletter được đặt hợp lý giúp phát triển danh sách email và duy trì liên lạc với độc giả. Fashion Lifestyle thân thiện với SEO và tối ưu hóa tốc độ. Theme hỗ trợ đa ngôn ngữ, RTL và plugin WooCommerce. Ngoài ra, Fashion Lifestyle đi kèm hỗ trợ kỹ thuật 1-1 đẳng cấp thế giới, với đội ngũ developer và designer năng động sẵn sàng trợ giúp.\n"
+"Demo: https://blossomthemes.com/theme-demo/?theme=fashion-lifestyle\n"
+"Hướng dẫn: https://docs.blossomthemes.com/docs/fashion-lifestyle/\n"
+"Trợ giúp: https://blossomthemes.com/support-ticket/"
+
+#: functions.php:1079
+msgid " Fashion Lifestyle | Developed By "
+msgstr "Fashion Lifestyle | Phát triển bởi"
+
+#: functions.php:511
+msgid "Menu"
+msgstr "Menu"
+
+#: functions.php:315
+msgid "Layout Settings"
+msgstr "Cài đặt bố cục"
+
+#: functions.php:304
+msgid "Primary color of the theme."
+msgstr "Màu sắc chính của giao diện."
+
+#: functions.php:303
+msgid "Primary Color"
+msgstr "Màu chính"
+
+#: functions.php:213
+msgid "Change the font size of your site."
+msgstr "Thay đổi cỡ chữ của trang web của bạn."
+
+#: functions.php:212
+msgid "Font Size"
+msgstr "Cỡ chữ"
+
+#: functions.php:190
+msgid "Secondary font of the site."
+msgstr "Phông chữ thứ hai của trang web."
+
+#: functions.php:189
+msgid "Secondary Font"
+msgstr "Phông chữ thứ hai"
+
+#: functions.php:169
+msgid "Primary font of the site."
+msgstr "Phông chữ chính của trang web."
+
+#: functions.php:168
+msgid "Primary Font"
+msgstr "Phông chữ chính"
+
+#: functions.php:148
+msgid "Typography"
+msgstr "Kiểu chữ"
+
+#: functions.php:115
+msgid "Demo & Documentation"
+msgstr "Demo và hướng dẫn"
+
+#: functions.php:1081
+msgid "https://wordpress.org/"
+msgstr "https://vi.wordpress.org/"
+
+#: functions.php:1081
+msgid " Powered by %s"
+msgstr "Được cung cấp bởi %s"
+
+#: functions.php:749
+msgctxt "Site Title Font: on or off"
+msgid "on"
+msgstr "bật"
+
+#: functions.php:748
+msgctxt "Secondary Font: on or off"
+msgid "on"
+msgstr "bật"
+
+#. Translators: If there are characters in your language that are not supported
+#. by respective fonts, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:747
+msgctxt "Primary Font: on or off"
+msgid "on"
+msgstr "bật"
+
+#: functions.php:416
+msgid "Choose the layout of the home page for your site."
+msgstr "Chọn bố cục trang chủ cho trang web của bạn."
+
+#: functions.php:415
+msgid "Home Page Layout"
+msgstr "Bố cục trang chủ"
+
+#: functions.php:395
+msgid "Home Page Layouts"
+msgstr "Bố cục trang chủ"
+
+#: functions.php:381
+msgid "Choose the layout of the slider for your site."
+msgstr "Chọn bố cục slider cho trang web của bạn."
+
+#: functions.php:380
+msgid "Slider Layout"
+msgstr "Bố cục Slider"
+
+#: functions.php:359
+msgid "Slider Layouts"
+msgstr "Bố cục Slider"
+
+#: functions.php:345
+msgid "This is the available layout for header"
+msgstr "Đây là bố cục có sẵn cho header"
+
+#: functions.php:324 functions.php:344
+msgid "Header Layout"
+msgstr "Bố cục header"
+
+#: functions.php:132
+msgid "%1$sDocumentation Link:%2$s %3$sClick here.%4$s"
+msgstr "%1$sLiên kết tài liệu:%2$s %3$sBấm vào đây.%4$s"
+
+#: functions.php:130
+msgid "%1$sDemo Link:%2$s %3$sClick here.%4$s"
+msgstr "%1$sLiên kết demo:%2$s %3$sBấm vào đây.%4$s"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://blossomthemes.com/"
+msgstr "https://blossomthemes.com/"
+
+#. Author of the theme
+#: style.css functions.php:1080
+#, gp-priority: low
+msgid "Blossom Themes"
+msgstr "Blossom Themes"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://blossomthemes.com/themes/fashion-lifestyle-free-wordpress-theme"
+msgstr "https://blossomthemes.com/themes/fashion-lifestyle-free-wordpress-theme"
